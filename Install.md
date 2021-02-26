@@ -1,0 +1,12 @@
+## 安装教程
+
+- OS：Ubuntu 18.04
+
+```bash
+sudo apt update
+sudo apt upgrade -y
+sudo apt install python3-pip python3 git -y
+mkdir ~/.pip && touch ~/.pip/pip.conf && echo -e "[global]\nindex-url = https://pypi.tuna.tsinghua.edu.cn/simple" >> ~/.pip/pip.conf
+pip3 install --upgrade pip # your pip version must be >= 19.3.
+
+```
